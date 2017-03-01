@@ -1,6 +1,22 @@
 Welcome to the microprot wiki!
 
 # Microprot snakemake rules
+## search PDB
+
+## split PDB
+
+## search CM
+
+## split CM
+
+## search Pfam
+
+## split Pfam
+
+## MSA HHblits
+
+## MSA ripe
+
 ## PSI-BLAST PSSM
 Original sets of parameters for PSIPRED, DISOPRED and MEMSAT-SVM
 * MEMSAT-SVM: invoke the program with the option `-mtx 1` and make sure that the input file is a PSI-BLAST result
